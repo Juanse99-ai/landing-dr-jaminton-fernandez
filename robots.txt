@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://landing-jaminton-fernandez.vercel.app/sitemap.xml
